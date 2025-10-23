@@ -53,7 +53,7 @@ This project requires a specific environment due to relying on an older version 
 * **Python Version:** **Python 3.8**. (This specific version is a dependency for ROS 1 Melodic compatibility.)
 * **Host OS:** The container was run on a host machine with Ubuntu 22.04.
 
-* ### Target Deployment Environment (Robot)
+### Target Deployment Environment (Robot)
 
 * **Platform:** Robotnik Summit XL-HL
 * **Robot OS:** **Ubuntu 18.04 (running ROS 1 Melodic)**
