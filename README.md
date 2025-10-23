@@ -12,7 +12,7 @@
 - [4. Model Architecture: LSTM-Autoencoder](#4-model-architecture-lstm-autoencoder)
 - [5. Key Results](#5-key-results)
 - [6. Environment & Deployment](#6-environment--deployment)
-- [7. Publication Status](#8-publication-status)
+- [7. Publication Status](#7-publication-status)
 
 ---
 
