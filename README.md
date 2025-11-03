@@ -1,6 +1,6 @@
 # Real-Time Sound Anomaly Detection System for Rescue Robots
 
-### BSc Computer Science Thesis (Grade: 9.6/10)
+### BSc Computer Science Thesis | Universidad Autónoma de Madrid | 2024-2025 | Grade: 9.6/10
 
 ---
 
